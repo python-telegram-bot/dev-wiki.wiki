@@ -13,6 +13,7 @@ Bots built using the `telegram.ext.Application` class (>=v20):
 | [GuardianVPN](https://github.com/mearashadowfax/GuardianVPN) | A Telegram bot that simplifies VPN configuration by providing users with configuration files on-demand | 20.1 | 2023 | [@GuardianVPNBot](https://t.me/GuardianVPNBot) |
 | [Instagram Assistant](https://github.com/rzashakeri/Instagram-Assistant) | Instagram Assistant on Telegram with download, upload and Lottery and Insights 💡 | 20.1 | 2023 | [Link](https://t.me/InstagramAssistantRobot) |
 | [kmua](https://github.com/krau/kmua-bot) | A bot with multiple group entertainment functions | 20.7 | 2024 | [@kmuav2bot](https://t.me/kmuav2bot) |
+| [jackett2telegram](https://github.com/danimart1991/jackett2telegram) | Jackett Indexers RSS Feed to Telegram Bot | 21.1 | 2024 | - |
 | [Rules Bot](https://github.com/python-telegram-bot/rules-bot) | A bot built by the PTB team that helps manage the PTB groups on Telegram | 20.2 | 2023 | [Link](https://t.me/roolsbot) |
 | [Shorts To Telegram](https://github.com/fauzaanu/Shorts_To_Telegram) | On receiving a YouTube Shorts Link this bot will send you back a telegram video | >=20.0a0 | 2022 | [Link](https://t.me/ShortsInTGBot) |
 | [Telegram Youtube DL](https://github.com/Kyryh/telegram-youtube-dl) | Bot that lets you download videos from Youtube and many other websites | 21.0 | 2024 | - |
