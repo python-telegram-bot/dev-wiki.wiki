@@ -318,11 +318,13 @@ async def button(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
         if query.inline_message_id
         else str(query.message.message_id)
     )
-    if "last_cbq" not in context.user_data:
+    if ("last_cbq" not in context.user_data or
+        context.user_data["last_cbq"] != unique_data):
         context.user_data["last_cbq"] = unique_data
     else:
-        if context.user_data["last_cbq"] == unique_data:
-            return
+        # answer to other calls, even if you ignore them
+        await query.answer()
+        return
     await query.answer()
     # long wait for something
     await asyncio.sleep(5)
