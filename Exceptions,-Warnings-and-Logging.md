@@ -41,7 +41,7 @@ In this case, you can set logging level specifically for `httpx`:
 ```py
 import logging
 
-logging.getLogger('httpcore').setLevel(logging.WARNING)
+logging.getLogger('httpx').setLevel(logging.WARNING)
 ```
 
 > If you set logging level to `DEBUG` for your application, you might want to set it to `INFO` for `httpx` (so you can see the requests that are made).
