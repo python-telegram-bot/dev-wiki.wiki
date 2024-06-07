@@ -62,7 +62,7 @@ This part is for setting up `logging` module, so you will know when (and why) th
 application = ApplicationBuilder().token('TOKEN').build()
 ```
 
-Here the first real magic happens: You have to create an `Application` object. Replace `'7320037739:AAGC1GB8pdmmUg0tYay4Ss5nlPd2rnqoyh0'` with your Bot's API token.
+Here the first real magic happens: You have to create an `Application` object. Replace `'TOKEN'` with your Bot's API token.
 For more details on how this works, see [[this page|Builder-Pattern]].
 
 **Related docs:** [`telegram.ext.ApplicationBuilder`](https://docs.python-telegram-bot.org/telegram.ext.applicationbuilder.html#telegram-ext-applicationbuilder), [`telegram.ext.Application`](https://docs.python-telegram-bot.org/telegram.ext.application.html#telegram.ext.Application)
