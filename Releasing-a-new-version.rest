@@ -68,14 +68,10 @@ Process
 
   $ python setup.py sdist bdist_wheel
   
-  This will also build PTB-Raw
-
 * Upload to PyPI (-s to sign the package with your GnuPG key!)::
  
   $ twine upload -s dist/python*
  
-  This will also upload PTB-Raw
-  
 * Push all changes
 
   $ git push
@@ -88,7 +84,6 @@ Process
   * create sha1 signature:
     ```bash
     sha1sum --binary dist/python-telegram-bot-X.Y.tar.gz > dist/python-telegram-bot-X.Y.tar.gz.sha1
-    sha1sum --binary dist/python-telegram-bot-raw-X.Y.tar.gz > dist/python-telegram-bot-raw-X.Y.tar.gz.sha1
     ```
   * Upload the source distribution from pypi as binary attachment + asc (gpg signature) + sha1 (create it yourself).
 
@@ -98,7 +93,7 @@ Process
 
 * `Close milestones`_ for this version.
 
-* Test in a clean virtualenv that ``pip install python-telegram-bot`` and ``pip install python-telegram-bot-raw`` work with the new version.
+* Test in a clean virtualenv that ``pip install python-telegram-bot`` work with the new version.
 
 * If the `doc-fixes`_ branch got merged, create a new one.
 

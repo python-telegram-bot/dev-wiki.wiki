@@ -30,7 +30,7 @@ Bots using Telegram Web Apps (>=v20):
 
 
 # Raw API (v20+)
-Bots using the raw API (>=v20). These bots either use `python-telegram-bot-raw` explicitly, or don't use the `telegram.ext` module at all:
+Bots using the raw API (>=v20). These bots either use the (deprecated) library `python-telegram-bot-raw` explicitly, or don't use the `telegram.ext` module at all:
 
 | Name | Description | PTB version | Year Updated | Try it Out | 
 | --- | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ Bots using Telegram Web Apps (<=v20):
 | --- | --- | --- | --- | --- |
 
 # Raw API (v13-)
-Bots using the raw API (<=v20). These bots either use `python-telegram-bot-raw` explicitly, or don't use the `telegram.ext` module at all:
+Bots using the raw API (<=v20). These bots either use the (deprecated) library `python-telegram-bot-raw` explicitly, or don't use the `telegram.ext` module at all:
 
 | Name | Description | PTB version | Year Updated | Try it Out | 
 | --- | --- | --- | --- | --- |
