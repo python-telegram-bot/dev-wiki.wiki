@@ -5,6 +5,7 @@ Bots built using the `telegram.ext.Application` class (>=v20):
 
 | Name | Description | PTB version | Year Updated | Try it Out | 
 | --- | --- | --- | --- | --- |
+| [microw](https://github.com/sickmz/microw)  |A telegram bot designed to track expenses. | - | 2024 |  - |
 | [Akinator-Bot](https://github.com/codewarnab/akinatorbot) | Play guessing game Akinator on Telegram. | 20.6 | 2023 |  [Link](https://t.me/Akinatorq_bot) |
 | [ChatControlCenter](https://github.com/ChatControlCenter/chatcontrolcenter) | Open source bot to administer a telegram group with different functionalities and blacklist | 21.1.1 | 2024 | [Link](https://t.me/chatcontrolcenter_bot) | 
 | [PlaylistLinkExtractor](https://github.com/codewarnab/youtubePlaylistExtractorBot) | Extracts video links from a youtube  playlist  | 20.7 | 2023 |  [Link](https://t.me/PlaylistlinkextractorBot) |
