@@ -164,6 +164,8 @@ As your bot is obviously a very loud one, let's continue with this theme for inl
 from telegram import InlineQueryResultArticle, InputTextMessageContent
 from telegram.ext import InlineQueryHandler
 
+from uuid import uuid4
+
 ...
 
 async def inline_caps(update: Update, context: ContextTypes.DEFAULT_TYPE):
@@ -173,7 +175,7 @@ async def inline_caps(update: Update, context: ContextTypes.DEFAULT_TYPE):
     results = []
     results.append(
         InlineQueryResultArticle(
-            id=query.upper(),
+            id=str(uuid4()),
             title='Caps',
             input_message_content=InputTextMessageContent(query.upper())
         )
