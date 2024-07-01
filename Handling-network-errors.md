@@ -45,7 +45,6 @@ The method `BaseRequest.do_request` accepts four parameters for controlling time
 * `pool_timeout` specifies the maximum amount of time (in seconds) to wait for a connection to become available from the connection pool
 
 The built-in `request.HTTPXRequest` (which implements `BaseRequest`) uses a default of 5 seconds for `{read, write, connect}_timeout` and 1 second for `pool_timeout`.
-`urllib3`.
 
 The `write_timeout` is overwritten to 20 seconds when using send methods which attach files (`send_audio`, `send_document`, etc.).
 When sending big files, calling `Bot.send_*(write_timeout=BIGGER_VALUE)` might be a good idea.
