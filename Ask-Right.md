@@ -1,4 +1,4 @@
-* ``# How to ask good technical questions
+# How to ask good technical questions
 
 When working with PTB, you will sooner or later have a question. And that's fine! You can only expand your knowledge by asking questions and getting answers.
 This article is about *how to ask good questions*, focusing on questions appearing when working with PTB.
