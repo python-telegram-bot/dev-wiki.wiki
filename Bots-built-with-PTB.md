@@ -7,6 +7,7 @@ Bots built using the `telegram.ext.Application` class (>=v20):
 | --- | --- | --- | --- | --- |
 | [Akinator-Bot](https://github.com/codewarnab/akinatorbot) | Play guessing game Akinator on Telegram. | 20.6 | 2023 |  [Link](https://t.me/Akinatorq_bot) |
 | [ChatControlCenter](https://github.com/ChatControlCenter/chatcontrolcenter) | Open source bot to administer a telegram group with different functionalities and blacklist | 21.1.1 | 2024 | [Link](https://t.me/chatcontrolcenter_bot) | 
+| [Eval Bot](https://github.com/shin-yue/eval-bot) | A simple bot to evaluates Python code asynchronously. | 21.6 | 2024 | [Link](https://t.me/runpytgbot) |
 | [PlaylistLinkExtractor](https://github.com/codewarnab/youtubePlaylistExtractorBot) | Extracts video links from a youtube  playlist  | 20.7 | 2023 |  [Link](https://t.me/PlaylistlinkextractorBot) |
 | [Engeybot](https://github.com/fauzaanu/engeybot) | A telegram bot that uses OPENAI Completions end point to give answers for questions along with a text to speech answer as audio file | 20.1 | 2023 | [@Engeybot](https://t.me/engeybot) |
 | [Feederbot](https://github.com/Dextroz/RSS_Feederbot) | A Telegram bot for reading RSS feeds. | 20.0a0 | 2022 | - |
@@ -22,7 +23,7 @@ Bots built using the `telegram.ext.Application` class (>=v20):
 | [Tiktok To Telegram](https://github.com/fauzaanu/Tiktok_To_Telegram) | On receiving a tiktok link this bot will send you back a watermark removed video back | 20.0a4 | 2022 | [Link](https://t.me/TokInTgBot) |
 | [Torrent Telegram Bot](https://github.com/fauzaanu/torrent_telegram_bot) | A bot that generates direct links from torrent magnet links, along with searching torrents from a search query | Unknown | 2022 | - |
 | [Twitter Status Bot](https://github.com/Bibo-Joshi/twitter-status-bot) | A simple Telegram Bot that let’s you create stickers looking like Tweets on the fly. | 20.1 | 2023 | [Link](https://t.me/TwitterStatusBot) |
-| [Eval-Telegram-Bot](https://github.com/shin-yue/eval-bot) | A simple bot to evaluates Python code asynchronously. | 21.6 | 2024 | [Link](https://t.me/runpytgbot) |
+
 
 # Web Apps (v20+)
 Bots using Telegram Web Apps (>=v20):
