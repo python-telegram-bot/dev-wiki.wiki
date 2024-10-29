@@ -36,12 +36,13 @@ at the beginning of your script. If you want debug logs instead, use `level=logg
 
 Note that also some third-party libraries that `python-telegram-bot` uses, make log entries in the same manner. If you are using the `basicConfig` from the example above, you will see that your log is cluttered with entries by `httpx`: starting with [v.0.24.1](https://github.com/encode/httpx/releases/tag/0.24.1), `httpx` logs all requests at `INFO` level, which makes sense for `httpx` but could annoy you as a PTB user. 
 
-In this case, you can set logging level specifically for `httpx`:
+In this case, you can set logging level specifically for `httpx` and `httpcore` (used by `httpx`:
 
 ```py
 import logging
 
 logging.getLogger('httpx').setLevel(logging.WARNING)
+logging.getLogger('httpcore').setLevel(logging.WARNING)
 ```
 
 > If you set logging level to `DEBUG` for your application, you might want to set it to `INFO` for `httpx` (so you can see the requests that are made).
