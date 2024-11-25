@@ -188,6 +188,10 @@ Finally, note that Telegram imposes some limits that restrict you to send ~30 Me
 * the [`JobQueue`](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Extensions---JobQueue)
 * PTBs mechanism to [avoid flood limits](https://github.com/python-telegram-bot/python-telegram-bot/wiki/Avoiding-flood-limits)
 
+> [!Tip]
+> With [Bot API 7.1](https://core.telegram.org/bots/api-changelog#october-31-2024) ([PTB v27.1](https://docs.python-telegram-bot.org/en/v21.7/changelog.html#version-21-7)), Telegram introduced the parameter [`allow_paid_broadcast`](https://docs.python-telegram-bot.org/en/v21.7/telegram.bot.html#telegram.Bot.send_message.params.allow_paid_broadcast).
+> This allows bots to send up to 1000 messages per second by paying a fee in Telegram Stars.
+
 ## How do I deal with a media group?
 
 The basic problem behind this question is simple. For the end user, it looks like one message, consisting of several medias, are sent to the receiver. For the bot API/bot developer, this is not the case however: Every media is send as one unique message, only linked via the unique [Message.media_group_id](https://python-telegram-bot.readthedocs.io/telegram.message.html#telegram.Message.media_group_id) attribute. So you need some way of determining when to start and to end collecting the media messages.
