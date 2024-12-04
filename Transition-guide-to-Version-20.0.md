@@ -35,7 +35,7 @@ If you notice that some non trivial change is missing in here, feel free to add 
     + [`telegram.ReplyMarkup`](#telegramreplymarkup)
     + [`telegram.VideoChat`](#telegramvideochat)
   * [`telegram.ext`](#telegramext)
-    + [`BasePersistence`](#basepersistence)
+    + [`BasePersistence`](#basepersistenca)
       - [`asyncio`](#asyncio-1)
       - [Data must be copyable](#data-must-be-copyable)
       - [Persisting `telegram.Bot` instances.](#persisting-telegrambot-instances)
