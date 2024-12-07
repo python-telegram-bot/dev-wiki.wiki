@@ -81,14 +81,7 @@ In the default networking backend, [`HTTPXRequest`](https://docs.python-telegram
 
 ## Stabilizing your app
 
-When a network error occurs, be prepared to catch the [raised exception](https://python-telegram-bot.readthedocs.io/telegram.error.html) and handle it according to your policy (do you want to retry? ignore? other?) or use PTBs built-in mechanism for [[exception handling|Exceptions,-Warnings-and-Logging]]. Note that for (network) errors that happen as part of [`Application.run_polling`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.application.html#telegram.ext.Application.run_polling)/[`Updater.start_polling`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.updater.html#telegram.ext.Updater.start_polling) are processed via the [`error_callback`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.updater.html#telegram.ext.Updater.start_polling.params.error_callback) parameter of `Updater.start_polling` rather than [`Application.process_error`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.application.html#telegram.ext.Application.process_error). If you whish to handle also those as part of `Application.process_error`, you can e.g. use
-
-```python
-def error_callback(error: Exception, application: Application) -> None:
-	application.create_task(application.process_error(update=None, error=error))
-```
-
-for that parameter. See also [this thread](https://github.com/python-telegram-bot/python-telegram-bot/issues/3430) for some discussion.
+When a network error occurs, be prepared to catch the [raised exception](https://python-telegram-bot.readthedocs.io/telegram.error.html) and handle it according to your policy (do you want to retry? ignore? other?) or use PTBs built-in mechanism for [[exception handling|Exceptions,-Warnings-and-Logging]]. Note that for (network) errors that happen as part of [`Application.run_polling`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.application.html#telegram.ext.Application.run_polling)/[`Updater.start_polling`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.updater.html#telegram.ext.Updater.start_polling) are *also* processed via [`Application.process_error`](https://docs.python-telegram-bot.org/en/stable/telegram.ext.application.html#telegram.ext.Application.process_error).
 
 ## PTB
 If you think of another way to improve stability from within ptb, please contact us (the maintainers).
