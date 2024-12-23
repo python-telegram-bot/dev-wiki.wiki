@@ -171,7 +171,7 @@ async def transaction(update, context):
   bank.log(BEGINNING_TRANSACTION, amount, source_id, target_id)
 
   source = bank.read_account(source_id)
-  target = bank.read_account(target_mehdi.khodadadehid)
+  target = bank.read_account(target_id)
 
   source.balance -= amount
   target.balance += amount
