@@ -4,7 +4,7 @@ Releasing a new version
 This project adheres to the `Semantic Versioning`_ specification by Tom Preston-Werner.
 
 The actual release (i.e. building the distributions and uploading to PyPI) are automated via GitHub actions.
-What currently needs to be done manually is updating the changelog, version files and the tag.
+What currently needs to be done manually is updating the changelog and version files.
 
 Process
 -------
@@ -30,12 +30,7 @@ Process
 
   Bump version to v<VERSION> (#<PR-Number>)
   
-* Create a tag for the new version::
-
-  ```bash
-  git tag -a v<VERSION>
-  git push origin v<VERSION>
-  ```
+* Trigger the `workflow for releasing to PyPI <https://github.com/python-telegram-bot/python-telegram-bot/actions/workflows/release_pypi.yml>`_ (click "Run workflow" and select the master branch)
 * Approve the deployment request for PyPI
 * Wait for the GitHub action to finish uploding to PyPI and the GitHub releases page
 * Adjust the `new release`_:
@@ -43,8 +38,6 @@ Process
   * Tag version: v<VERSION>
   * Release title: v<VERSION>
   * Description: <logs from CHANGES.rst>
-
-* Trigger documentation rebuild::
 
 * On `Readthedocs dashboard`_ trigger a build for stable release (you'd probably need to do it twice: check the git revision being built to make sure it's the right one).
 

@@ -12,6 +12,14 @@ Moreover, constantly retrying to send messages while ignoring API errors could r
 That means, if you're making a production-ready bot that is expected to have a large number of users, it's a good idea to use throughput limiting mechanism for messages being sent/requests being made to the Bot API.
 This way you can ensure that all messages would be delivered to end-users as soon as possible in ordered way.
 
+> [!Tip]
+> With [Bot API 7.1](https://core.telegram.org/bots/api-changelog#october-31-2024) ([PTB v27.1](https://docs.python-telegram-bot.org/en/v21.7/changelog.html#version-21-7)), Telegram introduced the parameter [`allow_paid_broadcast`](https://docs.python-telegram-bot.org/en/v21.7/telegram.bot.html#telegram.Bot.send_message.params.allow_paid_broadcast).
+> This allows bots to send up to 1000 messages per second by paying a fee in Telegram Stars.
+
+> [!Caution]
+> PTBs rate limiting mechanism doesn't take `allow_paid_broadcast` into account automatically.
+> If you want to use that parameter, make sure to implement the corresponding logic, so that the effect doesn't get lost.
+
 # PTBs Rate Limiting Mechanism
 
 Since v20 (v20.0a3, to be precise), PTB comes with a built-in mechanism to throttle the number of API requests that your bot makes per time interval.
